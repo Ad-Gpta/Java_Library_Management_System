@@ -21,6 +21,14 @@ public class Library {
 
     public static void addBook(Book book)
     {
+        for(Book b: libraryBooks)
+        {
+            if(b.equals(book))
+            {
+                System.out.println("Book already in library!");
+                return;
+            }
+        }
         libraryBooks.add(book);
         System.out.println("Book added to library!\n");
     }
